@@ -1,0 +1,66 @@
+export const CATEGORIES = ["ALL", "ENTRÉES", "SUSHI", "BOISSONS", "MIX BOX"];
+
+export const PRODUCTS = [
+  {
+    id: "royce",
+    name: "Royce roll",
+    category: "SUSHI",
+    desc: "Surimi mariné, Avocat, cheese - ( top : Dorade ou Thon rouge- cru or 🔥)",
+    inStock: true,
+    img: "https://images.unsplash.com/photo-1579584425555-c3ce17fd4351?w=600&h=600&fit=crop",
+    variants: [
+      { id: "royce-6", label: "6 pièces", price: 1000 },
+      { id: "royce-8", label: "8 pièces", price: 1400 },
+      { id: "royce-12", label: "12 pièces", price: 2000 },
+    ],
+  },
+  {
+    id: "crispy",
+    name: "Crispy roll",
+    category: "SUSHI",
+    desc: "Votre choix de filling, concombre, cheese ( top : spicy mayo, oignon crispy)",
+    inStock: true,
+    img: "https://images.unsplash.com/photo-1553621042-f6e147245754?w=600&h=600&fit=crop",
+    variants: [
+      { id: "crispy-6", label: "6 pièces", price: 850 },
+      { id: "crispy-8", label: "8 pièces", price: 1300 },
+      { id: "crispy-12", label: "12 pièces", price: 2200 },
+    ],
+  },
+  {
+    id: "futomaki",
+    name: "Futomaki roll",
+    category: "SUSHI",
+    desc: "Saumon, surimi, concombre, cream cheese",
+    inStock: true,
+    img: "https://images.unsplash.com/photo-1617196034183-421b4917c92d?w=600&h=600&fit=crop",
+    variants: [
+      { id: "futomaki-6", label: "6 pièces", price: 1000 },
+      { id: "futomaki-8", label: "8 pièces", price: 1450 },
+      { id: "futomaki-12", label: "12 pièces", price: 2000 },
+    ],
+  },
+  {
+    id: "burrito",
+    name: "Sushi burrito",
+    category: "SUSHI",
+    desc: "Votre choix de filling, surimi, concombre, cream cheese",
+    inStock: true,
+    img: "https://images.unsplash.com/photo-1611143669185-af224c5e3252?w=600&h=600&fit=crop",
+    variants: [
+      { id: "burrito-s", label: "Petit", price: 1900 },
+      { id: "burrito-l", label: "Grand", price: 2200 },
+    ],
+  },
+];
+
+export const INITIAL_CART = [
+  { id: "mixbox40", name: "Mix box 40", detail: "", qty: 1, price: 9000 },
+  {
+    id: "gyoza",
+    name: "Gyoza (Dumpling)",
+    detail: "Filling: Chicken (Steamed)",
+    qty: 1,
+    price: 850,
+  },
+];
